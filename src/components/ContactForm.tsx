@@ -5,6 +5,7 @@ import { createPortal } from "react-dom";
 import intlTelInput from "intl-tel-input";
 import "intl-tel-input/dist/css/intlTelInput.css";
 import Link from "next/link";
+import { sendEnquiryEmail } from "@/lib/mailer";
 
 interface EnquiryModalProps {
   type?: "enquiry" | "download";
@@ -104,27 +105,11 @@ function ContactForm({
     setLoading(true);
 
     try {
-      const res = await fetch(
-        "https://us-central1-email-js-1a09b.cloudfunctions.net/emailjs/submit-form",
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            ...formData,
-            phone: fullPhone,
-            subject: "Little England - Website",
-            form_source: window.location.href,
-            client: "true",
-            additionalRecipients: ["lokesh@imsolutions.mobi"],
-          }),
-        }
-      );
-
-      const text = await res.text();
-
-      if (!text.includes("successfully")) {
-        throw new Error("Failed");
-      }
+      await sendEnquiryEmail({
+        ...formData,
+        phone: fullPhone,
+        subject: "Little England - Website",
+      });
 
       setSuccess(true);
       setFormData({ name: "", email: "", message: "" });

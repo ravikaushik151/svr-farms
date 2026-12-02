@@ -3,6 +3,7 @@
 import { useState, ChangeEvent, FormEvent, MouseEvent } from 'react';
 import { PhoneInput } from 'react-international-phone';
 import 'react-international-phone/style.css'; // Essential for flag dropdown styling
+import { sendEnquiryEmail } from '@/lib/mailer';
 
 // Define a type for the props
 interface ContactFormPopupProps {
@@ -69,38 +70,23 @@ export default function ContactFormPopup({
         setSubmitting(true);
         setNote('Please wait...');
 
-        const payload = {
-            name: formData.name,
-            email: formData.email,
-            phone: formData.phone,
-            message: formData.message || 'interested',
-            subject: 'Enquire From Little England - Website',
-            form_source: 'Enquire From Little England - Website',
-            additionalRecipients: ['lokesh@imsolutions.mobi', 'ravi.k@imsolutions.mobi'],
-        };
-
         try {
-            const res = await fetch(
-                'your-emailer-endpoint', // Replace with your actual emailer endpoint
-                {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(payload),
-                }
-            );
-            const msg = await res.text();
+            await sendEnquiryEmail({
+                name: formData.name,
+                email: formData.email,
+                phone: formData.phone,
+                message: formData.message || 'interested',
+                subject: 'Enquire From Little England - Website',
+                formSource: 'Enquire From Little England - Website',
+            });
 
-            if (msg.trim() === 'OK') {
-                setNote('Email Sent Successfully!');
-                setFormData({ name: '', email: '', phone: '', message: '' });
-                
-                if (redirectUrl) {
-                    setTimeout(() => (window.location.href = redirectUrl), 2000);
-                }
-            } else {
-                setNote(msg);
+            setNote('Email Sent Successfully!');
+            setFormData({ name: '', email: '', phone: '', message: '' });
+
+            if (redirectUrl) {
+                setTimeout(() => (window.location.href = redirectUrl), 2000);
             }
-        } catch (error) {
+        } catch {
             setNote('Error sending email!');
         } finally {
             setSubmitting(false);

@@ -17,13 +17,52 @@ import {
     FaExternalLinkAlt
 } from 'react-icons/fa';
 import Link from 'next/link';
+import { sendEnquiryEmail } from '@/lib/mailer';
 
 export default function ContactPage() {
+    const [formData, setFormData] = useState({
+        name: '',
+        email: '',
+        phone: '',
+        message: '',
+    });
     const [agreed, setAgreed] = useState(false);
+    const [loading, setLoading] = useState(false);
+    const [error, setError] = useState('');
+    const [success, setSuccess] = useState(false);
 
-    const handleSubmit = (e: React.FormEvent) => {
+    const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
-        alert("Thank you for reaching out! Our team will get back to you shortly.");
+        setError('');
+        setSuccess(false);
+
+        const digitsOnly = formData.phone.replace(/\D/g, '');
+        if (!formData.name.trim()) return setError('Please enter your full name.');
+        if (!formData.email.trim()) return setError('Please enter a valid email address.');
+        if (digitsOnly.length < 10) return setError('Please enter a valid phone number.');
+        if (!formData.message.trim()) return setError('Please enter your message.');
+        if (!agreed) return setError('Please agree to the Privacy Policy.');
+
+        const formattedPhone =
+            digitsOnly.length === 10 ? `+91${digitsOnly}` : `+${digitsOnly}`;
+
+        setLoading(true);
+        try {
+            await sendEnquiryEmail({
+                name: formData.name,
+                email: formData.email,
+                phone: formattedPhone,
+                message: formData.message,
+                subject: 'Little England - Contact Us',
+            });
+            setSuccess(true);
+            setFormData({ name: '', email: '', phone: '', message: '' });
+            setAgreed(false);
+        } catch {
+            setError('Failed to send message. Please try again.');
+        } finally {
+            setLoading(false);
+        }
     };
 
     return (
@@ -114,6 +153,16 @@ export default function ContactPage() {
 
                                     {/* Form Fields */}
                                     <Form onSubmit={handleSubmit} className="contact-page-form">
+                                        {error && (
+                                            <div className="alert alert-danger py-2 small mb-3" role="alert">
+                                                {error}
+                                            </div>
+                                        )}
+                                        {success && (
+                                            <div className="alert alert-success py-2 small mb-3" role="alert">
+                                                Thank you for reaching out! Your message has been sent successfully.
+                                            </div>
+                                        )}
                                         <Row className="g-3 mb-3">
                                             <Col md={6}>
                                                 <InputGroup className="contact-input-group rounded-3 overflow-hidden">
@@ -126,8 +175,11 @@ export default function ContactPage() {
                                                     <Form.Control
                                                         type="text"
                                                         placeholder="Full Name"
+                                                        value={formData.name}
+                                                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                                                         className="border-start-0 py-2 ps-1"
                                                         style={{ fontSize: '0.9rem', minHeight: '48px' }}
+                                                        disabled={loading}
                                                         required
                                                     />
                                                 </InputGroup>
@@ -143,8 +195,11 @@ export default function ContactPage() {
                                                     <Form.Control
                                                         type="email"
                                                         placeholder="Email Address"
+                                                        value={formData.email}
+                                                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                                                         className="border-start-0 py-2 ps-1"
                                                         style={{ fontSize: '0.9rem', minHeight: '48px' }}
+                                                        disabled={loading}
                                                         required
                                                     />
                                                 </InputGroup>
@@ -164,8 +219,11 @@ export default function ContactPage() {
                                                 <Form.Control
                                                     type="tel"
                                                     placeholder="Phone Number"
+                                                    value={formData.phone}
+                                                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                                                     className="border-start-0 py-2 ps-1"
                                                     style={{ fontSize: '0.9rem', minHeight: '48px' }}
+                                                    disabled={loading}
                                                     required
                                                 />
                                             </InputGroup>
@@ -183,8 +241,11 @@ export default function ContactPage() {
                                                     as="textarea"
                                                     rows={5}
                                                     placeholder="Your Message"
+                                                    value={formData.message}
+                                                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                                                     className="border-start-0 py-2 ps-1"
                                                     style={{ fontSize: '0.9rem' }}
+                                                    disabled={loading}
                                                     required
                                                 />
                                             </InputGroup>
@@ -197,6 +258,7 @@ export default function ContactPage() {
                                                 id="privacy-checkbox"
                                                 checked={agreed}
                                                 onChange={(e) => setAgreed(e.target.checked)}
+                                                disabled={loading}
                                                 label={
                                                     <span className="small text-muted">
                                                         I agree to the <Link href="/privacy-policy" className="text-dark text-decoration-underline fw-medium">Privacy Policy</Link>
@@ -209,6 +271,7 @@ export default function ContactPage() {
                                         {/* Submit Button */}
                                         <Button
                                             type="submit"
+                                            disabled={loading}
                                             className="w-100 py-3 text-white rounded-3 d-flex align-items-center justify-content-center gap-2 shadow-sm"
                                             style={{
                                                 backgroundColor: '#114934',
@@ -219,7 +282,7 @@ export default function ContactPage() {
                                             }}
                                         >
                                             <FaPaperPlane size={14} style={{ color: '#c5a059' }} />
-                                            <span>SEND MESSAGE</span>
+                                            <span>{loading ? 'SENDING...' : 'SEND MESSAGE'}</span>
                                         </Button>
                                     </Form>
                                 </Card.Body>

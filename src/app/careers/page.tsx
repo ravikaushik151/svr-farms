@@ -4,6 +4,7 @@ import { useState } from 'react';
 import SectionTitle from '@/components/SectionTitle';
 import PageBanner from '@/components/PageBanner';
 import { Container, Row, Col, Card, Button, Modal, Form, Badge } from 'react-bootstrap';
+import { sendEnquiryEmail } from '@/lib/mailer';
 import { 
     FiBriefcase, 
     FiMapPin, 
@@ -122,18 +123,74 @@ const benefits = [
 export default function Careers() {
     const [showModal, setShowModal] = useState(false);
     const [selectedJob, setSelectedJob] = useState('');
+    const [formData, setFormData] = useState({
+        name: '',
+        email: '',
+        phone: '',
+        city: '',
+        experience: '',
+        resumeName: '',
+        coverLetter: '',
+    });
+    const [loading, setLoading] = useState(false);
+    const [error, setError] = useState('');
+    const [success, setSuccess] = useState(false);
 
     const handleShow = (jobTitle: string) => {
         setSelectedJob(jobTitle);
+        setError('');
+        setSuccess(false);
         setShowModal(true);
     };
 
-    const handleClose = () => setShowModal(false);
+    const handleClose = () => {
+        setShowModal(false);
+        setError('');
+        setSuccess(false);
+    };
 
-    const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
-        alert('Application submitted successfully!');
-        handleClose();
+        setError('');
+        setSuccess(false);
+
+        const formattedMessage = [
+            `Position Applied For: ${selectedJob}`,
+            `City: ${formData.city}`,
+            `Experience: ${formData.experience}`,
+            `Resume Selected: ${formData.resumeName || 'Not attached'}`,
+            '',
+            'Cover Letter / Message:',
+            formData.coverLetter,
+        ].join('\n');
+
+        setLoading(true);
+        try {
+            await sendEnquiryEmail({
+                name: formData.name,
+                email: formData.email,
+                phone: formData.phone,
+                message: formattedMessage,
+                subject: `Little England - Career Application (${selectedJob})`,
+            });
+            setSuccess(true);
+            setFormData({
+                name: '',
+                email: '',
+                phone: '',
+                city: '',
+                experience: '',
+                resumeName: '',
+                coverLetter: '',
+            });
+            setTimeout(() => {
+                handleClose();
+            }, 1500);
+        } catch {
+            setError('Failed to submit application. Please try again.');
+        } finally {
+            setLoading(false);
+        }
     };
 
     return (
@@ -283,6 +340,16 @@ export default function Careers() {
                 </Modal.Header>
                 <Modal.Body className="p-4">
                     <Form onSubmit={handleSubmit}>
+                        {error && (
+                            <div className="alert alert-danger py-2 small mb-3" role="alert">
+                                {error}
+                            </div>
+                        )}
+                        {success && (
+                            <div className="alert alert-success py-2 small mb-3" role="alert">
+                                Application submitted successfully! Our team will review and get back to you.
+                            </div>
+                        )}
                         <Row className="g-3">
                             <Col md={12}>
                                 <Form.Group>
@@ -291,6 +358,7 @@ export default function Careers() {
                                         value={selectedJob}
                                         onChange={(e) => setSelectedJob(e.target.value)}
                                         required
+                                        disabled={loading}
                                         className="py-2.5 rounded-3 border-light-subtle shadow-none"
                                     >
                                         <option value="" disabled>Select a position...</option>
@@ -307,7 +375,10 @@ export default function Careers() {
                                     <Form.Control 
                                         type="text" 
                                         placeholder="Enter your full name" 
+                                        value={formData.name}
+                                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                                         required 
+                                        disabled={loading}
                                         className="py-2.5 rounded-3 border-light-subtle shadow-none"
                                     />
                                 </Form.Group>
@@ -319,7 +390,10 @@ export default function Careers() {
                                     <Form.Control 
                                         type="email" 
                                         placeholder="Enter your email" 
+                                        value={formData.email}
+                                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                                         required 
+                                        disabled={loading}
                                         className="py-2.5 rounded-3 border-light-subtle shadow-none"
                                     />
                                 </Form.Group>
@@ -331,7 +405,10 @@ export default function Careers() {
                                     <Form.Control 
                                         type="tel" 
                                         placeholder="Enter phone number" 
+                                        value={formData.phone}
+                                        onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                                         required 
+                                        disabled={loading}
                                         className="py-2.5 rounded-3 border-light-subtle shadow-none"
                                     />
                                 </Form.Group>
@@ -343,7 +420,10 @@ export default function Careers() {
                                     <Form.Control 
                                         type="text" 
                                         placeholder="Enter your city" 
+                                        value={formData.city}
+                                        onChange={(e) => setFormData({ ...formData, city: e.target.value })}
                                         required 
+                                        disabled={loading}
                                         className="py-2.5 rounded-3 border-light-subtle shadow-none"
                                     />
                                 </Form.Group>
@@ -353,7 +433,10 @@ export default function Careers() {
                                 <Form.Group>
                                     <Form.Label className="fw-semibold text-secondary">Years of Experience</Form.Label>
                                     <Form.Select 
+                                        value={formData.experience}
+                                        onChange={(e) => setFormData({ ...formData, experience: e.target.value })}
                                         required
+                                        disabled={loading}
                                         className="py-2.5 rounded-3 border-light-subtle shadow-none"
                                     >
                                         <option value="">Select experience...</option>
@@ -371,7 +454,12 @@ export default function Careers() {
                                     <Form.Control 
                                         type="file" 
                                         accept=".pdf,.doc,.docx" 
+                                        onChange={(e) => {
+                                            const file = (e.target as HTMLInputElement).files?.[0];
+                                            setFormData({ ...formData, resumeName: file ? file.name : '' });
+                                        }}
                                         required 
+                                        disabled={loading}
                                         className="py-2 rounded-3 border-light-subtle shadow-none"
                                     />
                                 </Form.Group>
@@ -384,7 +472,10 @@ export default function Careers() {
                                         as="textarea" 
                                         rows={4} 
                                         placeholder="Tell us why you are a good fit for this role..." 
+                                        value={formData.coverLetter}
+                                        onChange={(e) => setFormData({ ...formData, coverLetter: e.target.value })}
                                         required 
+                                        disabled={loading}
                                         className="rounded-3 border-light-subtle shadow-none"
                                     />
                                 </Form.Group>
@@ -395,6 +486,7 @@ export default function Careers() {
                             <Button 
                                 variant="light" 
                                 onClick={handleClose} 
+                                disabled={loading}
                                 className="me-2 px-4 py-2 rounded-pill text-muted"
                                 style={{ fontSize: '0.9rem' }}
                             >
@@ -403,10 +495,11 @@ export default function Careers() {
                             <Button 
                                 variant="primary" 
                                 type="submit" 
+                                disabled={loading}
                                 className="px-5 py-2 rounded-pill text-white fw-semibold"
                                 style={{ fontSize: '0.9rem' }}
                             >
-                                Submit Application
+                                {loading ? 'Submitting...' : 'Submit Application'}
                             </Button>
                         </div>
                     </Form>
