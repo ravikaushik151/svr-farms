@@ -194,7 +194,31 @@ export default function RootLayout({
                     <Footer />
                 </div>
 
-                {/* Google Analytics Script */}
+                {/* Domain-specific Google Tag Manager / GA4 (one deployment serving .com and .in) */}
+                <Script id="google-tag-manager-domain" strategy="afterInteractive">
+                    {`
+                        (function(w, d, s, l) {
+                            var h = w.location.hostname.toLowerCase();
+                            var id =
+                                h === 'littleenglandfarms.com' || h.endsWith('.littleenglandfarms.com')
+                                    ? 'GTM-592MXC9H'
+                                    : h === 'littleenglandfarms.in' || h.endsWith('.littleenglandfarms.in')
+                                        ? 'GTM-MZW4NC2K'
+                                        : '';
+                            if (!id || d.querySelector('script[src*="googletagmanager.com/gtm.js?id=' + id + '"]')) return;
+                            w[l] = w[l] || [];
+                            w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+                            w.gtag = w.gtag || function() { w[l].push(arguments); };
+                            w.gtag('js', new Date());
+                            var j = d.createElement(s);
+                            j.async = true;
+                            j.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
+                            d.head.appendChild(j);
+                        })(window, document, 'script', 'dataLayer');
+                    `}
+                </Script>
+
+                {/* Google Analytics Fallback Script (for non-.com/.in hosts when env var is set) */}
                 {gaId && (
                     <>
                         <Script
