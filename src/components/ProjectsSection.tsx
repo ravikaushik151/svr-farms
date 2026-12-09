@@ -437,7 +437,7 @@ export default function ProjectsSection({ limit, showExploreButton = false }: Pr
                                                 </p>
                                                 <p className="mb-0 fw-semibold text-secondary" style={{ fontSize: '0.9rem' }}>
                                                     <FaEnvelope className="me-2 text-sanjeevani" style={{ color: '#c5a059' }} />
-                                                    <a href="mailto:info@littleengland.com" className="text-decoration-none text-dark hover-gold">info@littleengland.com</a>
+                                                    <a href="mailto:info@littleenglandfarms.com" className="text-decoration-none text-dark hover-gold">info@littleenglandfarms.com</a>
                                                 </p>
                                             </div>
                                             <Button

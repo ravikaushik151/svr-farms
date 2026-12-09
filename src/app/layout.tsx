@@ -110,7 +110,7 @@ const jsonLd = {
             image: 'https://svr-farms.vercel.app/banner-1.webp',
             description: 'Premium managed farmland and farm plots developer near Bangalore, presenting Tamara Valley in Thally.',
             telephone: '+91-9686777793',
-            email: 'info@littleengland.com',
+            email: 'info@littleenglandfarms.com',
             priceRange: '₹₹₹',
             address: {
                 '@type': 'PostalAddress',

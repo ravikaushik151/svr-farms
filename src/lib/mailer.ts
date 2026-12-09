@@ -1,7 +1,7 @@
 export const EMAIL_ENDPOINT =
   "https://us-central1-email-js-1a09b.cloudfunctions.net/emailjs/submit-form";
 
-export const DEFAULT_RECIPIENTS = ["info@littleengland.com"];
+export const DEFAULT_RECIPIENTS = ["info@littleenglandfarms.com"];
 
 const KNOWN_SITE_ORIGINS: Record<string, string> = {
   "littleenglandfarms.com": "https://www.littleenglandfarms.com",

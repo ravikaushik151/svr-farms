@@ -363,7 +363,7 @@ export default function ContactPage() {
                                             <div className="text-start">
                                                 <h6 className="fw-bold mb-1" style={{ color: '#c5a059', fontSize: '0.88rem' }}>Email Us</h6>
                                                 <p className="text-white-50 mb-0 small">
-                                                    <a href="mailto:info@littleengland.com" className="text-decoration-none text-white-50">info@littleengland.com</a>
+                                                    <a href="mailto:info@littleenglandfarms.com" className="text-decoration-none text-white-50">info@littleenglandfarms.com</a>
                                                 </p>
                                             </div>
                                         </div>

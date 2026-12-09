@@ -167,7 +167,7 @@ export default function Footer() {
                         </div>
                         <div className="d-flex justify-content-md-start justify-content-center">
                             <div className="text-sanjeevani md-md-3 me-2 mt-1"><FaEnvelope size={18} className="text-warm-white" /></div>
-                            <p className="text-white mb-0"><a href="mailto:info@littleengland.com" className="text-white text-decoration-none">info@littleengland.com</a></p>
+                            <p className="text-white mb-0"><a href="mailto:info@littleenglandfarms.com" className="text-white text-decoration-none">info@littleenglandfarms.com</a></p>
                         </div>
                     </div>
                 </div>
