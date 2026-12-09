@@ -3,6 +3,49 @@ export const EMAIL_ENDPOINT =
 
 export const DEFAULT_RECIPIENTS = ["info@littleengland.com"];
 
+const KNOWN_SITE_ORIGINS: Record<string, string> = {
+  "littleenglandfarms.com": "https://www.littleenglandfarms.com",
+  "www.littleenglandfarms.com": "https://www.littleenglandfarms.com",
+  "littleenglandfarms.in": "https://www.littleenglandfarms.in",
+  "www.littleenglandfarms.in": "https://www.littleenglandfarms.in",
+};
+
+/**
+ * Resolves the canonical origin for the currently active website (.com or .in).
+ */
+export function getActiveSiteOrigin(): string {
+  if (typeof window === "undefined") {
+    return "https://www.littleenglandfarms.com";
+  }
+
+  const host = window.location.hostname.toLowerCase();
+  return KNOWN_SITE_ORIGINS[host] || window.location.origin;
+}
+
+/**
+ * Returns the full active page URL using the canonical .com or .in domain.
+ */
+export function getActiveSiteUrl(): string {
+  if (typeof window === "undefined") {
+    return "https://www.littleenglandfarms.com/";
+  }
+
+  const host = window.location.hostname.toLowerCase();
+  const mappedOrigin = KNOWN_SITE_ORIGINS[host];
+  if (mappedOrigin) {
+    return `${mappedOrigin}${window.location.pathname}${window.location.search}`;
+  }
+
+  return window.location.href;
+}
+
+/**
+ * Returns the /thankyou redirect URL on the same website domain where the form was submitted.
+ */
+export function getSiteThankYouUrl(): string {
+  return `${getActiveSiteOrigin()}/thankyou`;
+}
+
 export interface SendEnquiryEmailParams {
   name: string;
   email: string;
@@ -14,7 +57,8 @@ export interface SendEnquiryEmailParams {
 }
 
 /**
- * Submits form enquiry details to the EmailJS cloud function endpoint.
+ * Submits form enquiry details to the EmailJS cloud function endpoint,
+ * tagging the active domain (.com vs .in) in subject and form_source.
  */
 export async function sendEnquiryEmail({
   name,
@@ -25,11 +69,12 @@ export async function sendEnquiryEmail({
   formSource,
   additionalRecipients = DEFAULT_RECIPIENTS,
 }: SendEnquiryEmailParams): Promise<void> {
-  const sourceUrl =
-    formSource ||
-    (typeof window !== "undefined"
-      ? window.location.href
-      : "https://svr-farms.vercel.app");
+  const activeOrigin = getActiveSiteOrigin();
+  const sourceUrl = formSource || getActiveSiteUrl();
+  const siteHost = new URL(activeOrigin).hostname;
+  const domainTaggedSubject = subject.includes(siteHost)
+    ? subject
+    : `${subject} (${siteHost})`;
 
   const res = await fetch(EMAIL_ENDPOINT, {
     method: "POST",
@@ -39,7 +84,7 @@ export async function sendEnquiryEmail({
       email: email.trim(),
       phone: phone.trim(),
       message: message.trim(),
-      subject,
+      subject: domainTaggedSubject,
       form_source: sourceUrl,
       client: "true",
       additionalRecipients,

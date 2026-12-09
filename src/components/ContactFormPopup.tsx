@@ -3,7 +3,7 @@
 import { useState, ChangeEvent, FormEvent, MouseEvent } from 'react';
 import { PhoneInput } from 'react-international-phone';
 import 'react-international-phone/style.css'; // Essential for flag dropdown styling
-import { sendEnquiryEmail } from '@/lib/mailer';
+import { sendEnquiryEmail, getActiveSiteOrigin, getSiteThankYouUrl } from '@/lib/mailer';
 
 // Define a type for the props
 interface ContactFormPopupProps {
@@ -77,15 +77,16 @@ export default function ContactFormPopup({
                 phone: formData.phone,
                 message: formData.message || 'interested',
                 subject: 'Enquire From Little England - Website',
-                formSource: 'Enquire From Little England - Website',
             });
 
             setNote('Email Sent Successfully!');
             setFormData({ name: '', email: '', phone: '', message: '' });
 
-            if (redirectUrl) {
-                setTimeout(() => (window.location.href = redirectUrl), 2000);
-            }
+            const targetUrl = redirectUrl
+                ? (redirectUrl.startsWith('http') ? redirectUrl : `${getActiveSiteOrigin()}${redirectUrl.startsWith('/') ? '' : '/'}${redirectUrl}`)
+                : getSiteThankYouUrl();
+
+            setTimeout(() => (window.location.href = targetUrl), 1500);
         } catch {
             setNote('Error sending email!');
         } finally {

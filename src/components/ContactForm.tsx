@@ -5,7 +5,7 @@ import { createPortal } from "react-dom";
 import intlTelInput from "intl-tel-input";
 import "intl-tel-input/dist/css/intlTelInput.css";
 import Link from "next/link";
-import { sendEnquiryEmail } from "@/lib/mailer";
+import { sendEnquiryEmail, getSiteThankYouUrl } from "@/lib/mailer";
 
 interface EnquiryModalProps {
   type?: "enquiry" | "download";
@@ -121,7 +121,7 @@ function ContactForm({
       }
 
       setTimeout(() => {
-        window.location.href = "/thankyou";
+        window.location.href = getSiteThankYouUrl();
       }, 1500);
     } catch {
       setError("Something went wrong.");

@@ -1,6 +1,6 @@
 'use client';
 import React, { useState } from 'react';
-import { sendEnquiryEmail } from '@/lib/mailer';
+import { sendEnquiryEmail, getSiteThankYouUrl } from '@/lib/mailer';
 
 export default function ContactForm() {
   const [form, setForm] = useState({ name: '', phone: '', email: '', message: '' });
@@ -26,6 +26,9 @@ export default function ContactForm() {
       });
       setSent(true);
       setForm({ name: '', phone: '', email: '', message: '' });
+      setTimeout(() => {
+        window.location.href = getSiteThankYouUrl();
+      }, 1500);
     } catch {
       setError('Failed to send request. Please try again.');
     } finally {

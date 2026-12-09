@@ -17,7 +17,7 @@ import {
     FaExternalLinkAlt
 } from 'react-icons/fa';
 import Link from 'next/link';
-import { sendEnquiryEmail } from '@/lib/mailer';
+import { sendEnquiryEmail, getSiteThankYouUrl } from '@/lib/mailer';
 
 export default function ContactPage() {
     const [formData, setFormData] = useState({
@@ -58,6 +58,9 @@ export default function ContactPage() {
             setSuccess(true);
             setFormData({ name: '', email: '', phone: '', message: '' });
             setAgreed(false);
+            setTimeout(() => {
+                window.location.href = getSiteThankYouUrl();
+            }, 1500);
         } catch {
             setError('Failed to send message. Please try again.');
         } finally {
