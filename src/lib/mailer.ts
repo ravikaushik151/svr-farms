@@ -1,8 +1,7 @@
 export const EMAIL_ENDPOINT =
   "https://us-central1-email-js-1a09b.cloudfunctions.net/emailjs/submit-form";
 
-// Temporary testing recipient; update when switching to final client/team recipients.
-export const DEFAULT_RECIPIENTS = ["ravi.k@imsolutions.mobi"];
+export const DEFAULT_RECIPIENTS = ["info@littleengland.com"];
 
 export interface SendEnquiryEmailParams {
   name: string;
