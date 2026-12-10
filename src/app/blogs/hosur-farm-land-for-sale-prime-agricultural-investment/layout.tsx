@@ -4,7 +4,7 @@ export const metadata: Metadata = {
     title: 'SRV Farms | Little England',
     description: 'SRV FARMS',
     alternates: {
-        canonical: 'https://svr-farms.vercel.app/blogs/hosur-farm-land-for-sale-prime-agricultural-investment',
+        canonical: 'https://www.littleenglandfarms.in/blogs/hosur-farm-land-for-sale-prime-agricultural-investment',
     },
 };
 

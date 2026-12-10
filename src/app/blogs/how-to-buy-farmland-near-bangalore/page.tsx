@@ -77,7 +77,7 @@ export default function BlogPage() {
                                                 </span><strong data-start={8557} data-end={8599}>Book a free site visit today with Little England Farms : To book <a href="/contact">Click here</a><br />
                                                     Follow Little England Farms for real stories and updates:&nbsp;[<a href="https://www.instagram.com/littleenglandfarms/" target="_blank" rel="noopener">Click Here</a>]<br />
                                                 </strong></p>
-                                            <p data-start={5446} data-end={5552}><em data-start={5446} data-end={5552}>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Stay informed with the latest in premium farmland and real estate investments — only With&nbsp;<a href="https://svr-farms.vercel.app/">SVR Farms</a></em></p>
+                                            <p data-start={5446} data-end={5552}><em data-start={5446} data-end={5552}>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Stay informed with the latest in premium farmland and real estate investments — only With&nbsp;<a href="https://www.littleenglandfarms.in/">SVR Farms</a></em></p>
                                         </div>
 
                                     </div>

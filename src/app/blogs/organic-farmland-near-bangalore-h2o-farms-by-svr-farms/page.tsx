@@ -97,7 +97,7 @@ export default function BlogPage() {
                                             <p>Let us guide you to the perfect investment.<br />
                                                 <span style={{ fontSize: 16 }}>Take a&nbsp;</span><a style={{ fontSize: 16, backgroundColor: '#ffffff' }} href="https://www.google.com/maps/@12.6275044,77.6458079,3a,88.2y,7.7h,88.46t/data=!3m8!1e1!3m6!1sCIABIhAWTU_gGUbMIXTJ072GnjjV!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAPRy3c-_mXuHiUMz7rGMhJA16-mh3ixYBUDRGY1t0kWzX3DxW53lUqdxip8CTTdeEhwq5LTh0jZqBu7iyxxtGmlb70wZMSjjqnLUed29KqoFE4xWDgyW6zbT7Xh_RmgFNcuO5jEO0Mc52koixCvv%3Dw900-h600-k-no-pi1.540905689460871-ya346.7665012429106-ro0-fo100!7i6720!8i3360?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">virtual tour</a><span style={{ fontSize: 16 }}> of Tamara Valley<br />
                                                 </span><strong style={{ fontSize: 16 }} data-start={8557} data-end={8599}>Book a site visit today with Little England Farms : To book&nbsp;<a href="/contact">Click here</a></strong></p>
-                                            <p style={{ textAlign: 'center' }} data-start={8440} data-end={8552}>Brought to you by <a href="https://svr-farms.vercel.app/">Little England Farms</a> your trusted source for farmland insights and premium real estate content.</p>
+                                            <p style={{ textAlign: 'center' }} data-start={8440} data-end={8552}>Brought to you by <a href="https://www.littleenglandfarms.in/">Little England Farms</a> your trusted source for farmland insights and premium real estate content.</p>
                                         </div>
 
 

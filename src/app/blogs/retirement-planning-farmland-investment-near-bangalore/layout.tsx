@@ -4,7 +4,7 @@ export const metadata: Metadata = {
     title: 'SRV Farms | Little England',
     description: 'SRV FARMS',
     alternates: {
-        canonical: 'https://svr-farms.vercel.app/blogs/retirement-planning-farmland-investment-near-bangalore',
+        canonical: 'https://www.littleenglandfarms.in/blogs/retirement-planning-farmland-investment-near-bangalore',
     },
 };
 

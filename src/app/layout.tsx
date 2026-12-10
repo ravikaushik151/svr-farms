@@ -96,11 +96,11 @@ const jsonLd = {
     '@graph': [
         {
             '@type': 'RealEstateAgent',
-            '@id': 'https://svr-farms.vercel.app/#organization',
+            '@id': 'https://www.littleenglandfarms.com/#organization',
             name: 'SVR Farms',
-            url: 'https://svr-farms.vercel.app',
-            logo: 'https://svr-farms.vercel.app/LE_Web_Logo.png',
-            image: 'https://svr-farms.vercel.app/banner-1.webp',
+            url: 'https://www.littleenglandfarms.com',
+            logo: 'https://www.littleenglandfarms.com/LE_Web_Logo.png',
+            image: 'https://www.littleenglandfarms.com/banner-1.webp',
             description: 'Premium managed farmland and farm plots developer near Bangalore, presenting Tamara Valley in Thally.',
             telephone: '+91-9686777793',
             email: 'info@littleenglandfarms.com',
@@ -129,15 +129,15 @@ const jsonLd = {
         },
         {
             '@type': 'WebSite',
-            '@id': 'https://svr-farms.vercel.app/#website',
-            url: 'https://svr-farms.vercel.app',
+            '@id': 'https://www.littleenglandfarms.com/#website',
+            url: 'https://www.littleenglandfarms.com',
             name: 'SVR Farms',
             publisher: {
-                '@id': 'https://svr-farms.vercel.app/#organization',
+                '@id': 'https://www.littleenglandfarms.com/#organization',
             },
             potentialAction: {
                 '@type': 'SearchAction',
-                target: 'https://svr-farms.vercel.app/blogs?q={search_term_string}',
+                target: 'https://www.littleenglandfarms.com/blogs?q={search_term_string}',
                 'query-input': 'required name=search_term_string',
             },
         },
