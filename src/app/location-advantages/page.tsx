@@ -34,7 +34,7 @@ export default function LocationAdvantages() {
 
             {/* Page Banner with breadcrumbs */}
             <PageBanner
-                title="Location Advantages"
+                title="Why Thally Is an Ideal Location for Farmland Near Bangalore"
                 backgroundImage="/banner/location-advantage_banner.webp"
                 breadcrumbCurrent="Location Advantages"
             />

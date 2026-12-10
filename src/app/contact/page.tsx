@@ -70,7 +70,7 @@ export default function ContactPage() {
 
     return (
         <>
-            <PageBanner title="Contact Us" backgroundImage="/banner/Contact us_Banner.webp" />
+            <PageBanner title="Find Your Ideal Farmland for Sale Near Bangalore" backgroundImage="/banner/Contact us_Banner.webp" breadcrumbCurrent="Contact Us" />
 
 
             <div
@@ -104,9 +104,9 @@ export default function ContactPage() {
                             <span style={{ width: '40px', height: '1px', backgroundColor: '#c5a059' }}></span>
                         </div>
 
-                        <h1 className="section-heading mb-2 text-sanjeevani">
+                        <h2 className="section-heading mb-2 text-sanjeevani">
                             Get in Touch
-                        </h1>
+                        </h2>
 
                         <div className="section-divider-bar mx-auto"></div>
 

@@ -7,7 +7,7 @@ export default function FaqPage() {
     return (
         <>
             <PageBanner
-                title="FAQ"
+                title="Frequently Asked Questions About Little England Farms"
                 backgroundImage="/banner/banner-faq.webp"
                 breadcrumbCurrent="FAQ"
             />

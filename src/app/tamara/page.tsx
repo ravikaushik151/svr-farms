@@ -14,11 +14,6 @@ import Gallery from '@/components/tamara/Gallery';
 import MyAccordion from "@/components/MyAccordion";
 import MyAccordionList from "@/components/MyAccordionList";
 
-export const metadata = {
-    title: 'Tamara Valley — Luxury Living Amidst Nature',
-    description: 'Tamara Valley: premium villa plots, sustainable living, and luxury amenities amidst lush green valleys.',
-};
-
 export default function TamaraPage() {
     const faqItems = [
         {

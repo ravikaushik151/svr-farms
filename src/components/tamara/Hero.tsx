@@ -26,7 +26,7 @@ export default function Hero() {
                                 fontSize: 'clamp(1.85rem, 6vw, 3.25rem)'
                             }}
                         >
-                            Nature’s Premium Address
+                            Tamara Valley – Premium Managed Farmland in Thally
                         </h1>
                         <p className="lead text-center mb-2">Near Bengaluru</p>
                         <p className='fs-6 text-center mb-2 px-1' style={{ letterSpacing: '0.5px' }}>

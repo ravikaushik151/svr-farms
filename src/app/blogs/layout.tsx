@@ -1,14 +1,24 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'SRV Farms | Little England',
-    description: 'SRV FARMS',
+    title: {
+        absolute: 'Farmland Blogs & Buying Guides | Little England Farms Bangalore',
+    },
+    description:
+        'Explore farmland buying guides, expert tips and insights from Little England Farms. Learn about managed farmland in Thally, land ownership and projects near Bangalore.',
+    keywords: [
+        'Farmland in Bangalore',
+        'Farmland for Sale Near Bangalore',
+        'Agricultural Land for Sale in Thally',
+        'Managed Farmland in Thally',
+        'Farmland Investment',
+        'Little England Farms',
+    ],
     alternates: {
-        canonical: 'https://svr-farms.vercel.app/blogs',
+        canonical: 'https://www.littleenglandfarms.in/blogs',
     },
 };
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
-    // The layout simply wraps your page content
     return <>{children}</>;
 }

@@ -1,8 +1,22 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'FAQ — Little England Managed Farmland',
-    description: 'Got questions about managed organic farmland? Read our frequently asked questions about Little England, located in the Thally-Hosur corridor near Bangalore. Learn about title clearance, farm management, construction guidelines, and more.',
+    title: {
+        absolute: 'Little England Farms FAQ | Best farmland developers in bangalore',
+    },
+    description:
+        "Explore Little England Farms FAQs about farmland investment, project details, amenities, location benefits and why we are among Bangalore's best farmland developers.",
+    keywords: [
+        'Little England Farms FAQ',
+        'Managed Farmland in Thally',
+        'Farmland Near Bangalore',
+        'Agricultural Land for Sale in Thally',
+        'Tamara Valley FAQs',
+        'Farmland Ownership',
+    ],
+    alternates: {
+        canonical: 'https://www.littleenglandfarms.in/faq',
+    },
 };
 
 export default function FaqLayout({

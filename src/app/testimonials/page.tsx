@@ -8,7 +8,7 @@ import { Container } from 'react-bootstrap';
 export default function Testimonials() {
     return (
         <>
-            <PageBanner title="Testimonials" backgroundImage="/banner/Testimonials_Banner.webp" />
+            <PageBanner title="Little England Farms Reviews – What Our Landowners Say" backgroundImage="/banner/Testimonials_Banner.webp" breadcrumbCurrent="Testimonials" />
             <TestimonialsSection />
         </>
     );

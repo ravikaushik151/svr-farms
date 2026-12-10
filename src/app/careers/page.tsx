@@ -195,7 +195,7 @@ export default function Careers() {
 
     return (
         <>
-            <PageBanner title="Careers" backgroundImage="/banner/Careers_Banner.webp" />
+            <PageBanner title="Build Your Career With Little England Farms" backgroundImage="/banner/Careers_Banner.webp" breadcrumbCurrent="Careers" />
             
             {/* Intro Section */}
             <Container className="py-5">

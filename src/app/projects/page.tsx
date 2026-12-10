@@ -8,7 +8,7 @@ import { Container } from 'react-bootstrap';
 export default function Projects() {
     return (
         <>
-            <PageBanner title="Our Projects" backgroundImage="/banner/Projects_Banner.webp" />
+            <PageBanner title="Explore Agricultural Land for Sale in Thally at Tamara Valley" backgroundImage="/banner/Projects_Banner.webp" breadcrumbCurrent="Projects" />
             <div className="py-2">
                 <Container>
 

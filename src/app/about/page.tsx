@@ -28,8 +28,9 @@ export default function About() {
         <>
             {/* 1. Hero / Page Banner Section with Breadcrumbs */}
             <PageBanner
-                title="About Us"
+                title="About Little England Farms – Trusted Farmland Developers"
                 backgroundImage="/banner/About us_Banner.webp"
+                breadcrumbCurrent="About Us"
             />
 
             {/* Intro Section */}

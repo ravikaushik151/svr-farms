@@ -36,26 +36,19 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-    metadataBase: new URL('https://svr-farms.vercel.app'),
+    metadataBase: new URL('https://www.littleenglandfarms.com'),
     title: {
-        default: 'SVR Farms | Managed Farmland & Farm Plots Near Bangalore',
+        default: 'Tamara Valley Farms | Managed Farmland in Thally by SVR Farms',
         template: '%s | SVR Farms',
     },
-    description: 'Explore premium managed farmland and farm plots near Bangalore with SVR Farms. Flagship project Tamara Valley in Thally offers luxury farm living, high returns, and eco-friendly retreat.',
+    description: 'Discover Tamara Valley Farms by SVR Farms, offering managed farmland in Thally. Explore Tamara Valley and enjoy peaceful surroundings close to nature for your plans.',
     keywords: [
-        'Tamara Valley',
-        'Tamara Valley Farms',
-        'Tamara Valley by SVR Farms',
-        'Tamara Valley Price',
-        'Farmland for Sale in Thalli',
-        'Organic Farmland in Thalli',
-        'Agricultural Land for Sale Thalli',
-        'Farm Plots for Sale in Thalli',
-        'Managed Farmland near Thalli',
-        'Luxury Farmland in Thalli Bangalore',
         'Farmland in Bangalore',
-        'Managed Farmland Near Bangalore',
-        'Little England Farms'
+        'Little England Farms',
+        'Farmland for Sale Near Bangalore',
+        'Top Farmland Developers in Bangalore',
+        'Best Farmland Developers in Bangalore',
+        'Managed Farmland in Thally'
     ],
     authors: [{ name: 'SVR Farms' }],
     creator: 'SVR Farms',
@@ -72,28 +65,28 @@ export const metadata: Metadata = {
         },
     },
     alternates: {
-        canonical: '/',
+        canonical: 'https://www.littleenglandfarms.com/',
     },
     openGraph: {
         type: 'website',
         locale: 'en_IN',
-        url: 'https://svr-farms.vercel.app',
+        url: 'https://www.littleenglandfarms.com/',
         siteName: 'SVR Farms',
-        title: 'SVR Farms | Managed Farmland & Farm Plots Near Bangalore',
-        description: 'Explore premium managed farmland and farm plots near Bangalore with SVR Farms. Flagship project Tamara Valley in Thally offers luxury organic farm living, high returns, and eco-friendly retreat.',
+        title: 'Tamara Valley Farms | Managed Farmland in Thally by SVR Farms',
+        description: 'Discover Tamara Valley Farms by SVR Farms, offering managed farmland in Thally. Explore Tamara Valley and enjoy peaceful surroundings close to nature for your plans.',
         images: [
             {
                 url: '/banner-1.webp',
                 width: 1200,
                 height: 630,
-                alt: 'SVR Farms - Managed Farmland Near Bangalore',
+                alt: 'Tamara Valley Farms - Managed Farmland in Thally by SVR Farms',
             },
         ],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'SVR Farms | Managed Farmland & Farm Plots Near Bangalore',
-        description: 'Explore premium managed farmland and farm plots near Bangalore with SVR Farms. Flagship project Tamara Valley in Thally.',
+        title: 'Tamara Valley Farms | Managed Farmland in Thally by SVR Farms',
+        description: 'Discover Tamara Valley Farms by SVR Farms, offering managed farmland in Thally. Explore Tamara Valley and enjoy peaceful surroundings close to nature for your plans.',
         images: ['/banner-1.webp'],
     },
 };

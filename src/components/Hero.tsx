@@ -71,7 +71,7 @@ export default function Hero() {
                                     fontSize: 'clamp(1.85rem, 5.5vw, 3.75rem)'
                                 }}
                             >
-                                Managed Organic Farmland Near Bengaluru
+                                Tamara Valley Farms – Premium Farmland in Thally
                             </h1>
                             <p className="lead fs-5 fs-md-4 mb-4 mb-md-5 text-white-90" style={{ letterSpacing: '0.5px' }}>
                                 In the belt British called Little England

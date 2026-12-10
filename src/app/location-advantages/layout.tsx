@@ -1,8 +1,22 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Location Advantages — Thally & Little England Farmland | Little England',
-    description: 'Explore the location advantages of Thally, known as India\'s Little England. Highlighting cool climate, rich historical heritage, excellent connectivity to Bangalore & Hosur, and rising infrastructure.',
+    title: {
+        absolute: 'Farmland for Sale in Thally | Location Advantages & Benefits',
+    },
+    description:
+        'Discover farmland for sale in Thally near Bangalore. Explore scenic surroundings, road connectivity, nearby destinations and the location advantages for landowners.',
+    keywords: [
+        'Farmland for Sale in Thally',
+        'Agricultural Land for Sale in Thally',
+        'Farmland Near Bangalore',
+        'Farmland in Bangalore',
+        'Tamara Valley Location',
+        'Managed Farmland in Thally',
+    ],
+    alternates: {
+        canonical: 'https://www.littleenglandfarms.in/location-advantages',
+    },
 };
 
 export default function LocationAdvantagesLayout({
