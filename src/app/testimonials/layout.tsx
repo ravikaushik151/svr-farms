@@ -15,7 +15,7 @@ export const metadata: Metadata = {
         'Managed Farmland Reviews',
     ],
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/testimonials',
+        canonical: '/testimonials',
     },
 };
 

@@ -162,10 +162,10 @@ export default function BlogPage() {
   <p data-start={8276} data-end={8405}>From nature lovers to investors and retirees, everyone is showing strong interest in this region, and for all the right reasons.</p>
   <h2 data-start={8440} data-end={8552}>Ready to explore premium <strong data-start={8465} data-end={8505}>managed farmlands in South Bangalore</strong>?</h2>
   <p data-start={8440} data-end={8552}>Let us guide you to the perfect investment.</p>
-  <p data-start={8554} data-end={8761}><strong data-start={8557} data-end={8599}>Book a site visit today with Little England Farms : To book <a href="/contact">Click here</a></strong><br data-start={8633} data-end={8636} /><strong data-start={8639} data-end={8704}>Explore Tamara Valley: 300 Acres of Premium <a href="https://www.instagram.com/littleenglandfarms/" target="_blank" rel="noopener">Managed Farmland</a> : </strong><strong data-start={8639} data-end={8704}><a href="/tamara-valley-farm-project">Click here</a></strong></p>
+  <p data-start={8554} data-end={8761}><strong data-start={8557} data-end={8599}>Book a site visit today with Little England Farms : To book <a href="/contact">Click here</a></strong><br data-start={8633} data-end={8636} /><strong data-start={8639} data-end={8704}>Explore Tamara Valley: 300 Acres of Premium <a href="https://www.instagram.com/littleenglandfarms/" target="_blank" rel="noopener">Managed Farmland</a> : </strong><strong data-start={8639} data-end={8704}><a href="/tamara">Click here</a></strong></p>
   <p>Read more about Farmland investment and how to earn passive income from Managed Farmland:<br />
     1. <a href="/blogs/5-upcoming-trends-in-future-of-farmland-investment">5 Upcoming Trends in Farmland Investment</a><br />
-    2. <a href="/blogs/red-soil-farmlands-near-bangalore-Little-England-Farms">Why Red Soil is a Game-Changer for Farmland Investors in Bangalore</a><br />
+    2. <a href="/blogs/red-soil-farmlands-near-bangalore-svr-farms">Why Red Soil is a Game-Changer for Farmland Investors in Bangalore</a><br />
     3. <a href="/blogs/leasing-out-managed-farmland-2025">From Bengaluru to steady farm income: A story</a><br />
     4. <a href="/blogs/agroforestry-on-farmland">Agroforestry on Farmland: How Bangalore, Hosur, and Thalli Investors Are Unlocking Hidden Value</a></p>
 </div>

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
         'Jobs at Little England Farms',
     ],
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/careers',
+        canonical: '/careers',
     },
 };
 

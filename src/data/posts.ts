@@ -86,9 +86,9 @@ export const posts: Post[] = [
         category: "Investment",
         title: "H2O Farms Near Bangalore: A Premium Managed Farmland Experience By Little England",
         date: "29th June 2026",
-        image: "/blog/organic-farmland-near-bangalore-h2o-farms-by-Little-England-Farms.webp",
+        image: "/blog/organic-farmland-near-bangalore-h2o-farms-by-svr-farms.webp",
         text: "Organic farmland near Bangalore has rapidly become a preferred asset for urban investors and families seeking clean living, long-term land security, a...",
-        slug: "organic-farmland-near-bangalore-h2o-farms-by-Little-England-Farms"
+        slug: "organic-farmland-near-bangalore-h2o-farms-by-svr-farms"
     },
     {
         id: 10,
@@ -212,9 +212,9 @@ export const posts: Post[] = [
         category: "Investment",
         title: "Why Little England Is the Best Managed Farmland Near Bangalore in 2025",
         date: "29th June 2026",
-        image: "/blog/best-managed-farmland-near-bangalore-Little-England-Farms.webp",
+        image: "/blog/best-managed-farmland-near-bangalore-svr-farms.webp",
         text: "Looking for safe, profitable, and lifestyle-friendly managed farmland near Bangalore? You’re not alone. As city investors look for cleaner air, bett...",
-        slug: "best-managed-farmland-near-bangalore-Little-England-Farms"
+        slug: "best-managed-farmland-near-bangalore-svr-farms"
     },
     {
         id: 24,
@@ -383,9 +383,9 @@ export const posts: Post[] = [
         category: "Investment",
         title: "Why Red Soil is a Game-Changer for Farmland Investors in Bangalore",
         date: "29th June 2026",
-        image: "/blog/red-soil-farmlands-near-bangalore-Little-England-Farms.webp",
+        image: "/blog/red-soil-farmlands-near-bangalore-svr-farms.webp",
         text: "The future of farming is not just green — it’s red.",
-        slug: "red-soil-farmlands-near-bangalore-Little-England-Farms"
+        slug: "red-soil-farmlands-near-bangalore-svr-farms"
     },
     {
         id: 43,

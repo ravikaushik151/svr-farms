@@ -1,8 +1,64 @@
 {
-  "rewrites": [
+  "redirects": [
     {
-      "source": "/google8b693fcff708246a.html",
-      "destination": "/google8b693fcff708246a"
+      "source": "/blogs/community-farms",
+      "destination": "/blogs/managed-farmland-communities-future-of-rural-living",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/managed-farmland-near-bangalore-tamara-valley",
+      "destination": "/tamara",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/managed-farms",
+      "destination": "/projects",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/organic-farmland-near-bangalore-h2o-farms-by-Little-England-Farms",
+      "destination": "/blogs/organic-farmland-near-bangalore-h2o-farms-by-svr-farms",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/organic-farmland-near-bangalore-h2o-farms-by-Little-Eng",
+      "destination": "/blogs/organic-farmland-near-bangalore-h2o-farms-by-svr-farms",
+      "statusCode": 301
+    },
+    {
+      "source": "/tamara-valley-farm-project",
+      "destination": "/tamara",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/best-managed-farmland-near-bangalore-Little-England-Farms",
+      "destination": "/blogs/best-managed-farmland-near-bangalore-svr-farms",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/red-soil-farmlands-near-bangalore-Little-England-Farms",
+      "destination": "/blogs/red-soil-farmlands-near-bangalore-svr-farms",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/gallery",
+      "destination": "/tamara",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/green-vista-managed-farmland",
+      "destination": "/projects",
+      "statusCode": 301
+    },
+    {
+      "source": "/tamara-valley",
+      "destination": "/tamara",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/2023/09/25/managed-farmland-near-bangalore",
+      "destination": "/blogs/managed-farmland-near-bangalore",
+      "statusCode": 301
     }
   ]
 }

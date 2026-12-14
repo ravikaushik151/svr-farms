@@ -4,7 +4,7 @@ export const metadata: Metadata = {
     title: 'SRV Farms | Little England',
     description: 'SRV FARMS',
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/blogs/hosur-agricultural-land-own-fertile-land-today',
+        canonical: '/blogs/hosur-agricultural-land-own-fertile-land-today',
     },
 };
 

@@ -41,7 +41,7 @@ export default function BlogPage() {
                                             <p data-start={2057} data-end={2098}>Demand for organic and locally grown food</p>
                                             <p data-start={2101} data-end={2148}>Urbanization and the shift towards second homes</p>
                                             <p data-start={2151} data-end={2220}>Policy reforms easing farmland ownership for NRIs and urban investors</p>
-                                            <p data-start={2223} data-end={2260}>Growth in <a href="/blogs/managed-farms"><strong data-start={2233} data-end={2253}>managed farmland</strong></a> models</p>
+                                            <p data-start={2223} data-end={2260}>Growth in <a href="/projects"><strong data-start={2233} data-end={2253}>managed farmland</strong></a> models</p>
                                             <p data-start={2262} data-end={2470}>According to Knight Frank’s 2024 report, agricultural land prices have risen by <strong data-start={2342} data-end={2357}>10–14% CAGR</strong> in peri-urban areas like <strong data-start={2383} data-end={2428}>Hosur, Thalli, and outskirts of Bangalore</strong>, making it a compelling real estate play.</p>
                                             <h2 data-start={2477} data-end={2521}>Benefits of Investing in Farmland in 2025</h2>
                                             <h3 data-start={2523} data-end={2563}>Land Appreciation and Capital Growth</h3>

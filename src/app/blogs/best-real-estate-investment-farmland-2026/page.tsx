@@ -49,7 +49,7 @@ export default function BlogPage() {
                       <h3>Why These Areas Stand Out</h3>
                       <p>These factors support the long-term value and appeal of owning farmland in this region.</p>
                       <h2>The H2O Farms Model: Smart, Sustainable, and Profitable</h2>
-                      <p>Among current farmland projects, <a href="/blogs/organic-farmland-near-bangalore-h2o-farms-by-Little-England-Farms"><strong>H2O Farms</strong></a> has gained a reputation for sustainability and investment potential.</p>
+                      <p>Among current farmland projects, <a href="/blogs/organic-farmland-near-bangalore-h2o-farms-by-svr-farms"><strong>H2O Farms</strong></a> has gained a reputation for sustainability and investment potential.</p>
                       <h3>📌 Overview of H2O Farms</h3>
                       <p>H2O Farms spans <strong>61 acres</strong> near Bangalore in Bergai, Tamil Nadu. The project emphasizes water conservation, biodiversity, and agricultural sustainability, making it attractive to both lifestyle buyers and investors.</p>
                       <h3>🌿 Investor Benefits</h3>
@@ -84,7 +84,7 @@ export default function BlogPage() {
                       <p><strong>5️⃣ Why is water conservation important for farmland investments?</strong><br />
                         Reliable water systems ensure productivity and long-term land health. H2O Farms incorporates these systems into its development strategy.</p>
                       <p data-start={0} data-end={68} data-is-last-node data-is-only-node><strong data-start={8557} data-end={8599}>Book a site visit today with Little England Farms : To book&nbsp;<a href="/contact">Click here</a><br />
-                      </strong><strong data-start={8639} data-end={8704}>Explore Tamara Valley: 300 Acres of Premium&nbsp;<a href="https://www.instagram.com/littleenglandfarms/" target="_blank" rel="noopener">Managed Farmland</a>&nbsp;:&nbsp;</strong><strong data-start={8639} data-end={8704}><a href="/tamara-valley-farm-project">Click here</a></strong></p>
+                      </strong><strong data-start={8639} data-end={8704}>Explore Tamara Valley: 300 Acres of Premium&nbsp;<a href="https://www.instagram.com/littleenglandfarms/" target="_blank" rel="noopener">Managed Farmland</a>&nbsp;:&nbsp;</strong><strong data-start={8639} data-end={8704}><a href="/tamara">Click here</a></strong></p>
                       <p data-start={5446} data-end={5552}><em data-start={5446} data-end={5552}>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Stay informed with the latest in premium farmland and best real estate investments — only With <a href="https://www.littleenglandfarms.in/">SVR Farms</a></em></p>
                     </div>
 

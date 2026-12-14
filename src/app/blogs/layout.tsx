@@ -15,7 +15,7 @@ export const metadata: Metadata = {
         'Little England Farms',
     ],
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/blogs',
+        canonical: '/blogs',
     },
 };
 

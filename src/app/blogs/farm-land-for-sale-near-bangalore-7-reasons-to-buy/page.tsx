@@ -62,7 +62,7 @@ export default function BlogPage() {
                                             <p>Choose a property that offers fencing, borewells, internal roads, and electricity.</p>
                                             <h2>Case Study: Little England Farms’ Tamara Valley Project</h2>
                                             <p>Located near Denkanikottai, <strong>Tamara Valley by Little England Farms</strong> is a perfect example of a managed farmland project that combines natural beauty with professional land management. With mango plantations, scenic surroundings, and a strong community focus, Tamara Valley is ideal for both personal and investment purposes.</p>
-                                            <p><a href="/tamara-valley">Explore Tamara Valley</a></p>
+                                            <p><a href="/tamara">Explore Tamara Valley</a></p>
                                             <h2>Who Should Invest in Farm Land?</h2>
                                             <h2>Tips for a Successful Farmland Investment</h2>
                                             <h2>Future of Farmland Investment Near Bangalore</h2>

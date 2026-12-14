@@ -15,7 +15,7 @@ export const metadata: Metadata = {
         'Managed Farmland in Thally',
     ],
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/location-advantages',
+        canonical: '/location-advantages',
     },
 };
 

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
         'Farmland Ownership',
     ],
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/faq',
+        canonical: '/faq',
     },
 };
 

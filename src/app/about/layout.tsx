@@ -14,7 +14,7 @@ export const metadata: Metadata = {
         'Farmland in Bangalore',
     ],
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/about',
+        canonical: '/about',
     },
 };
 

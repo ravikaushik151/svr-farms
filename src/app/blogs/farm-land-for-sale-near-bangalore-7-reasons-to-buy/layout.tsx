@@ -4,7 +4,7 @@ export const metadata: Metadata = {
     title: 'SRV Farms | Little England',
     description: 'SRV FARMS',
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/blogs/farm-land-for-sale-near-bangalore-7-reasons-to-buy',
+        canonical: '/blogs/farm-land-for-sale-near-bangalore-7-reasons-to-buy',
     },
 };
 

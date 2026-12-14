@@ -5,6 +5,7 @@ import { Inter, Jost, Playfair_Display } from 'next/font/google';
 import Script from 'next/script';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { getRequestSiteOrigin } from '@/lib/site';
 
 const inter = Inter({
     subsets: ['latin'],
@@ -35,122 +36,130 @@ export const viewport: Viewport = {
     maximumScale: 5,
 };
 
-export const metadata: Metadata = {
-    metadataBase: new URL('https://www.littleenglandfarms.com'),
-    title: {
-        default: 'Tamara Valley Farms | Managed Farmland in Thally by SVR Farms',
-        template: '%s | SVR Farms',
-    },
-    description: 'Discover Tamara Valley Farms by SVR Farms, offering managed farmland in Thally. Explore Tamara Valley and enjoy peaceful surroundings close to nature for your plans.',
-    keywords: [
-        'Farmland in Bangalore',
-        'Little England Farms',
-        'Farmland for Sale Near Bangalore',
-        'Top Farmland Developers in Bangalore',
-        'Best Farmland Developers in Bangalore',
-        'Managed Farmland in Thally'
-    ],
-    authors: [{ name: 'SVR Farms' }],
-    creator: 'SVR Farms',
-    publisher: 'SVR Farms',
-    robots: {
-        index: true,
-        follow: true,
-        googleBot: {
+export async function generateMetadata(): Promise<Metadata> {
+    const origin = await getRequestSiteOrigin();
+
+    return {
+        metadataBase: new URL(origin),
+        title: {
+            default: 'Tamara Valley Farms | Managed Farmland in Thally by SVR Farms',
+            template: '%s | SVR Farms',
+        },
+        description: 'Discover Tamara Valley Farms by SVR Farms, offering managed farmland in Thally. Explore Tamara Valley and enjoy peaceful surroundings close to nature for your plans.',
+        keywords: [
+            'Farmland in Bangalore',
+            'Little England Farms',
+            'Farmland for Sale Near Bangalore',
+            'Top Farmland Developers in Bangalore',
+            'Best Farmland Developers in Bangalore',
+            'Managed Farmland in Thally'
+        ],
+        authors: [{ name: 'SVR Farms' }],
+        creator: 'SVR Farms',
+        publisher: 'SVR Farms',
+        robots: {
             index: true,
             follow: true,
-            'max-video-preview': -1,
-            'max-image-preview': 'large',
-            'max-snippet': -1,
+            googleBot: {
+                index: true,
+                follow: true,
+                'max-video-preview': -1,
+                'max-image-preview': 'large',
+                'max-snippet': -1,
+            },
         },
-    },
-    alternates: {
-        canonical: 'https://www.littleenglandfarms.com/',
-    },
-    openGraph: {
-        type: 'website',
-        locale: 'en_IN',
-        url: 'https://www.littleenglandfarms.com/',
-        siteName: 'SVR Farms',
-        title: 'Tamara Valley Farms | Managed Farmland in Thally by SVR Farms',
-        description: 'Discover Tamara Valley Farms by SVR Farms, offering managed farmland in Thally. Explore Tamara Valley and enjoy peaceful surroundings close to nature for your plans.',
-        images: [
-            {
-                url: '/banner-1.webp',
-                width: 1200,
-                height: 630,
-                alt: 'Tamara Valley Farms - Managed Farmland in Thally by SVR Farms',
-            },
-        ],
-    },
-    twitter: {
-        card: 'summary_large_image',
-        title: 'Tamara Valley Farms | Managed Farmland in Thally by SVR Farms',
-        description: 'Discover Tamara Valley Farms by SVR Farms, offering managed farmland in Thally. Explore Tamara Valley and enjoy peaceful surroundings close to nature for your plans.',
-        images: ['/banner-1.webp'],
-    },
-};
-
-const jsonLd = {
-    '@context': 'https://schema.org',
-    '@graph': [
-        {
-            '@type': 'RealEstateAgent',
-            '@id': 'https://www.littleenglandfarms.com/#organization',
-            name: 'SVR Farms',
-            url: 'https://www.littleenglandfarms.com',
-            logo: 'https://www.littleenglandfarms.com/LE_Web_Logo.png',
-            image: 'https://www.littleenglandfarms.com/banner-1.webp',
-            description: 'Premium managed farmland and farm plots developer near Bangalore, presenting Tamara Valley in Thally.',
-            telephone: '+91-9686777793',
-            email: 'info@littleenglandfarms.com',
-            priceRange: '₹₹₹',
-            address: {
-                '@type': 'PostalAddress',
-                streetAddress: '509, Third Floor, 17th Main, 6th Cross Rd, 6th Block, Koramangala',
-                addressLocality: 'Bengaluru',
-                addressRegion: 'Karnataka',
-                postalCode: '560095',
-                addressCountry: 'IN',
-            },
-            geo: {
-                '@type': 'GeoCoordinates',
-                latitude: '12.9352',
-                longitude: '77.6245',
-            },
-            openingHoursSpecification: [
+        alternates: {
+            canonical: '/',
+        },
+        openGraph: {
+            type: 'website',
+            locale: 'en_IN',
+            url: `${origin}/`,
+            siteName: 'SVR Farms',
+            title: 'Tamara Valley Farms | Managed Farmland in Thally by SVR Farms',
+            description: 'Discover Tamara Valley Farms by SVR Farms, offering managed farmland in Thally. Explore Tamara Valley and enjoy peaceful surroundings close to nature for your plans.',
+            images: [
                 {
-                    '@type': 'OpeningHoursSpecification',
-                    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-                    opens: '09:00',
-                    closes: '18:00',
+                    url: '/banner-1.webp',
+                    width: 1200,
+                    height: 630,
+                    alt: 'Tamara Valley Farms - Managed Farmland in Thally by SVR Farms',
                 },
             ],
         },
-        {
-            '@type': 'WebSite',
-            '@id': 'https://www.littleenglandfarms.com/#website',
-            url: 'https://www.littleenglandfarms.com',
-            name: 'SVR Farms',
-            publisher: {
-                '@id': 'https://www.littleenglandfarms.com/#organization',
-            },
-            potentialAction: {
-                '@type': 'SearchAction',
-                target: 'https://www.littleenglandfarms.com/blogs?q={search_term_string}',
-                'query-input': 'required name=search_term_string',
-            },
+        twitter: {
+            card: 'summary_large_image',
+            title: 'Tamara Valley Farms | Managed Farmland in Thally by SVR Farms',
+            description: 'Discover Tamara Valley Farms by SVR Farms, offering managed farmland in Thally. Explore Tamara Valley and enjoy peaceful surroundings close to nature for your plans.',
+            images: ['/banner-1.webp'],
         },
-    ],
-};
+    };
+}
+
+function buildJsonLd(origin: string) {
+    return {
+        '@context': 'https://schema.org',
+        '@graph': [
+            {
+                '@type': 'RealEstateAgent',
+                '@id': `${origin}/#organization`,
+                name: 'SVR Farms',
+                url: origin,
+                logo: `${origin}/LE_Web_Logo.png`,
+                image: `${origin}/banner-1.webp`,
+                description: 'Premium managed farmland and farm plots developer near Bangalore, presenting Tamara Valley in Thally.',
+                telephone: '+91-9686777793',
+                email: 'info@littleenglandfarms.com',
+                priceRange: '₹₹₹',
+                address: {
+                    '@type': 'PostalAddress',
+                    streetAddress: '509, Third Floor, 17th Main, 6th Cross Rd, 6th Block, Koramangala',
+                    addressLocality: 'Bengaluru',
+                    addressRegion: 'Karnataka',
+                    postalCode: '560095',
+                    addressCountry: 'IN',
+                },
+                geo: {
+                    '@type': 'GeoCoordinates',
+                    latitude: '12.9352',
+                    longitude: '77.6245',
+                },
+                openingHoursSpecification: [
+                    {
+                        '@type': 'OpeningHoursSpecification',
+                        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+                        opens: '09:00',
+                        closes: '18:00',
+                    },
+                ],
+            },
+            {
+                '@type': 'WebSite',
+                '@id': `${origin}/#website`,
+                url: origin,
+                name: 'SVR Farms',
+                publisher: {
+                    '@id': `${origin}/#organization`,
+                },
+                potentialAction: {
+                    '@type': 'SearchAction',
+                    target: `${origin}/blogs?q={search_term_string}`,
+                    'query-input': 'required name=search_term_string',
+                },
+            },
+        ],
+    };
+}
 
 const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
-export default function RootLayout({
+export default async function RootLayout({
     children,
 }: {
     children: React.ReactNode;
 }) {
+    const origin = await getRequestSiteOrigin();
+    const jsonLd = buildJsonLd(origin);
     return (
         <html lang="en" className={`${inter.variable} ${jost.variable} ${playfair.variable}`}>
             <head>

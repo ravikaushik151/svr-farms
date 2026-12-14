@@ -4,7 +4,7 @@ export const metadata: Metadata = {
     title: 'SRV Farms | Little England',
     description: 'SRV FARMS',
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/blogs/nri-farmland-investment-india',
+        canonical: '/blogs/nri-farmland-investment-india',
     },
 };
 

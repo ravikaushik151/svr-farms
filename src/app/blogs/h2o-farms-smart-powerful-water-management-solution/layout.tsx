@@ -4,7 +4,7 @@ export const metadata: Metadata = {
     title: 'SRV Farms | Little England',
     description: 'SRV FARMS',
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/blogs/h2o-farms-smart-powerful-water-management-solution',
+        canonical: '/blogs/h2o-farms-smart-powerful-water-management-solution',
     },
 };
 

@@ -98,7 +98,7 @@ export default function BlogPage() {
                                             <p data-start={7247} data-end={7310}><strong data-start={7247} data-end={7310}>So, are you ready to turn your farmland dream into reality?<br />
                                             </strong></p>
                                             <p><a href="/contact">Call now or book your farm visit</a>&nbsp;— your green investment journey starts here.<br />
-                                                <strong data-start={362} data-end={391}>View Our Project Profile:</strong>&nbsp;[<a href="/blogs/managed-farms">Click Here</a>]&nbsp; &nbsp;<br data-start={404} data-end={407} /><strong>Visit Little England Farms Profile For more Updates</strong> : [<a href="https://www.instagram.com/littleenglandfarms/" target="_blank" rel="noopener">Click Here</a>]</p>
+                                                <strong data-start={362} data-end={391}>View Our Project Profile:</strong>&nbsp;[<a href="/projects">Click Here</a>]&nbsp; &nbsp;<br data-start={404} data-end={407} /><strong>Visit Little England Farms Profile For more Updates</strong> : [<a href="https://www.instagram.com/littleenglandfarms/" target="_blank" rel="noopener">Click Here</a>]</p>
                                             <p>Whether you’re buying for returns, peace of mind, or purpose, make sure your land grows value&nbsp;<em>and</em> values.</p>
                                         </div>
 

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
         'SVR Farms Contact',
     ],
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/contact',
+        canonical: '/contact',
     },
 };
 

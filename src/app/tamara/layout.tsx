@@ -17,7 +17,7 @@ export const metadata: Metadata = {
         'Farmland for Sale in Thally',
     ],
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/tamara',
+        canonical: '/tamara',
     },
 };
 

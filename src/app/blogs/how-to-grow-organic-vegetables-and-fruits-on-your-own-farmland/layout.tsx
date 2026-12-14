@@ -4,7 +4,7 @@ export const metadata: Metadata = {
     title: 'SRV Farms | Little England',
     description: 'SRV FARMS',
     alternates: {
-        canonical: 'https://www.littleenglandfarms.in/blogs/how-to-grow-organic-vegetables-and-fruits-on-your-own-farmland',
+        canonical: '/blogs/how-to-grow-organic-vegetables-and-fruits-on-your-own-farmland',
     },
 };
 
