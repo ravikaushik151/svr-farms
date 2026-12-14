@@ -302,6 +302,21 @@ body {
 .modal-title {color:#114934 !important;font-weight: bold !important;font-size: 1.25em !important;}
 
 /* Input Group and Form Control Consistency */
+.input-group {
+  position: relative;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  width: 100%;
+}
+
+.input-group > .form-control,
+.input-group > .form-select {
+  position: relative;
+  flex: 1 1 auto;
+  width: 1%;
+  min-width: 0;
+}
 .input-group > .form-control,
 .input-group > .form-select,
 .input-group > .input-group-text {

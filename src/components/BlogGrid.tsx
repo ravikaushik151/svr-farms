@@ -94,21 +94,21 @@ const BlogGrid: React.FC = () => {
                 {/* Search Bar Row */}
                 <Row className="justify-content-center mb-5 mt-4">
                     <Col md={8} lg={6}>
-                        <InputGroup className="shadow-sm border rounded-pill overflow-hidden bg-white px-3 py-1">
-                            <InputGroup.Text className="bg-transparent border-0 text-muted">
-                                <FiSearch size={20} />
+                        <InputGroup className="shadow-sm border rounded-pill overflow-hidden bg-white px-3 py-1 align-items-center">
+                            <InputGroup.Text className="bg-transparent border-0 text-muted pe-1">
+                                <FiSearch size={18} />
                             </InputGroup.Text>
                             <Form.Control
                                 type="text"
                                 placeholder="Search our articles..."
                                 value={searchQuery}
                                 onChange={handleSearchChange}
-                                className="border-0 shadow-none py-2 text-dark"
+                                className="border-0 shadow-none bg-transparent py-2 text-dark"
                                 style={{ fontSize: '1rem', outline: 'none' }}
                             />
                             {searchQuery && (
                                 <InputGroup.Text
-                                    className="bg-transparent border-0 text-muted cursor-pointer hover-text-dark"
+                                    className="bg-transparent border-0 text-muted cursor-pointer hover-text-dark ps-1"
                                     onClick={handleClearSearch}
                                     style={{ cursor: 'pointer' }}
                                 >
