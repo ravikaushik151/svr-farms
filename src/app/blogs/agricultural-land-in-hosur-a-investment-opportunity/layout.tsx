@@ -1,14 +1,15 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'SRV Farms | Little England',
-    description: 'SRV FARMS',
+    title: {
+        absolute: "Agricultural Land in Hosur | Smart Investment Opportunity",
+    },
+    description: "Explore agricultural land in Hosur with Little England Farms. Discover farmland investment benefits, managed farming and sustainable long-term ownership opportunities.",
     alternates: {
-        canonical: '/blogs/agricultural-land-in-hosur-a-investment-opportunity',
+        canonical: "/blogs/agricultural-land-in-hosur-a-investment-opportunity",
     },
 };
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
-    // The layout simply wraps your page content
     return <>{children}</>;
 }

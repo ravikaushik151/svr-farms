@@ -1,14 +1,15 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'SRV Farms | Little England',
-    description: 'SRV FARMS',
+    title: {
+        absolute: "Biodiversity in Agroforestry Farms | Benefits & Importance",
+    },
+    description: "Discover the importance of biodiversity in agroforestry farms. Learn how diverse trees, crops and wildlife improve soil health and support sustainable farming.",
     alternates: {
-        canonical: '/blogs/biodiversity-in-agroforestry-farms',
+        canonical: "/blogs/biodiversity-in-agroforestry-farms",
     },
 };
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
-    // The layout simply wraps your page content
     return <>{children}</>;
 }

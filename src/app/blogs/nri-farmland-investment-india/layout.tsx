@@ -1,14 +1,15 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'SRV Farms | Little England',
-    description: 'SRV FARMS',
+    title: {
+        absolute: "NRI Farmland Investment in India | Bangalore & Hosur",
+    },
+    description: "Explore why NRIs are considering farmland over apartments in India. Compare investment benefits, managed farmland options and ownership factors near Bangalore.",
     alternates: {
-        canonical: '/blogs/nri-farmland-investment-india',
+        canonical: "/blogs/nri-farmland-investment-india",
     },
 };
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
-    // The layout simply wraps your page content
     return <>{children}</>;
 }

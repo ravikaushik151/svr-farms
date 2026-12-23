@@ -1,14 +1,15 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'SRV Farms | Little England',
-    description: 'SRV FARMS',
+    title: {
+        absolute: "Buy Farmland Near Bangalore: Complete Buyer Checklist",
+    },
+    description: "Planning to buy farmland near Bangalore? Explore this buyer checklist covering legal verification, location, water access, soil quality and investment considerations.",
     alternates: {
-        canonical: '/blogs/buy-farmland-near-bangalore-checklist',
+        canonical: "/blogs/buy-farmland-near-bangalore-checklist",
     },
 };
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
-    // The layout simply wraps your page content
     return <>{children}</>;
 }

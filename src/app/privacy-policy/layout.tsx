@@ -1,14 +1,15 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'SRV Farms | Little England',
-    description: 'SRV FARMS',
+    title: {
+        absolute: "Privacy Policy & Data Protection | Little England Farms",
+    },
+    description: "Read the Little England Farms Privacy Policy to understand how personal information is collected, used, shared and protected when you visit our website.",
     alternates: {
-        canonical: '/privacy-policy',
+        canonical: "/privacy-policy",
     },
 };
 
 export default function Page({ children }: { children: React.ReactNode }) {
-    // The layout simply wraps your page content
     return <>{children}</>;
 }

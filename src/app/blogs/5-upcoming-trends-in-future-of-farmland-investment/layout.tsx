@@ -1,14 +1,15 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'SRV Farms | Little England',
-    description: 'SRV FARMS',
+    title: {
+        absolute: "5 Upcoming Farmland Investment Trends to Watch in 2026",
+    },
+    description: "Discover 5 upcoming farmland investment trends in 2026, including managed farmland, agri-tech, sustainable farming, fractional ownership and weekend farm retreats.",
     alternates: {
-        canonical: '/blogs/5-upcoming-trends-in-future-of-farmland-investment',
+        canonical: "/blogs/5-upcoming-trends-in-future-of-farmland-investment",
     },
 };
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
-    // The layout simply wraps your page content
     return <>{children}</>;
 }

@@ -1,14 +1,15 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'SRV Farms | Little England',
-    description: 'SRV FARMS',
+    title: {
+        absolute: "Best Farmland Real Estate Investment in 2026 | Bangalore",
+    },
+    description: "Explore the best farmland investment opportunities in 2026. Discover managed farmland near Bangalore, sustainable agriculture and long-term ownership benefits.",
     alternates: {
-        canonical: '/blogs/best-real-estate-investment-farmland-2026',
+        canonical: "/blogs/best-real-estate-investment-farmland-2026",
     },
 };
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
-    // The layout simply wraps your page content
     return <>{children}</>;
 }

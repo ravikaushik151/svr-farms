@@ -1,14 +1,15 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'SRV Farms | Little England',
-    description: 'SRV FARMS',
+    title: {
+        absolute: "Managed Farmland Near Hosur | Benefits & Investment Guide",
+    },
+    description: "Discover why managed farmland near Hosur is gaining attention. Explore investment benefits, land appreciation, farm management services, income options and buying tips.",
     alternates: {
-        canonical: '/blogs/managed-farmland-near-hosur-hassle-free-farm-ownership',
+        canonical: "/blogs/managed-farmland-near-hosur-hassle-free-farm-ownership",
     },
 };
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
-    // The layout simply wraps your page content
     return <>{children}</>;
 }
