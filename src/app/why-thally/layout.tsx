@@ -1,10 +1,12 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Why Thally — The Little England Managed Farmland Advantage',
-    description: 'Discover why Thally (Little England) is the prime managed farmland location near Bangalore. Thriving climate, excellent NH 44 connectivity, STRR loop, Metro line, and robust appreciation potential.',
+    title: {
+        absolute: "Why Thally? Farmland Near Bangalore | Little England Farms Today!",
+    },
+    description: "Discover why Thally suits farmland buyers near Bangalore, with scenic views, pleasant weather, green spaces and peaceful weekend breaks for nature lovers year-round.",
     alternates: {
-        canonical: '/why-thally',
+        canonical: "/why-thally",
     },
 };
 

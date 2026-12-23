@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: {
-        absolute: "Managed Farmland Near Bangalore | Benefits & Investment",
+        absolute: "Managed Farmland Near Bangalore | Little England Farms Guide 2026",
     },
     description: "Explore managed farmland near Bangalore with Little England Farms. Discover expert farm management, sustainable agriculture, natural surroundings and ownership benefits.",
     alternates: {
